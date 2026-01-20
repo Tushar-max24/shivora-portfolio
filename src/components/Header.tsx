@@ -52,10 +52,17 @@ const Header: React.FC = () => {
     >
       <div className="container flex justify-between items-center">
         <div 
-          className="text-2xl font-bold font-display text-white cursor-pointer transition-all duration-300 hover:scale-105"
+          className="flex items-center space-x-3 cursor-pointer transition-all duration-300 hover:scale-105"
           onClick={() => scrollToSection('hero')}
         >
-          <span className="gradient-text">Shivora</span> AI
+          <img 
+            src="/logo.png" 
+            alt="Shivora AI Logo" 
+            className="h-8 md:h-10 w-auto object-contain"
+          />
+          <div className="text-2xl font-bold font-display text-white">
+            <span className="gradient-text">Shivora</span> AI
+          </div>
         </div>
         
         <div className="hidden md:flex items-center space-x-2">
