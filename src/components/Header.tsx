@@ -58,9 +58,9 @@ const Header: React.FC = () => {
           <img 
             src="/logo.png" 
             alt="Shivora AI Logo" 
-            className="h-6 md:h-7 w-auto object-contain"
+            className="h-14 w-auto object-contain"
           />
-          <div className="text-xl md:text-2xl font-bold font-display text-white">
+          <div className="text-lg md:text-xl font-bold font-display text-white">
             <span className="gradient-text">Shivora</span> AI
           </div>
         </div>
